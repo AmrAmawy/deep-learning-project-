@@ -150,4 +150,4 @@ kagglehub>=0.2.0
 
 - **Name**: Amr El Amawy, mahmoud Galal, abdelshafy ayman
 - **Course**: Deep Learning / Reinforcement Learning
-- **Institution**: Your University
+- **Institution**: Egyptian chinese University
